@@ -11,7 +11,6 @@ import { FinanceInvoicing } from './components/admin/FinanceInvoicing';
 import { AutomationsNotifications } from './components/admin/AutomationsNotifications';
 import { ApiIntegrationsExplorer } from './components/admin/ApiIntegrationsExplorer';
 import { CustomerPortal } from './components/customer/CustomerPortal';
-// import { UpworkProposalView } from './components/proposal/UpworkProposalView';
 import { StorageService } from './services/storageService';
 import { UserRole, IndustryType, ActivityLog, Booking } from './types';
 
