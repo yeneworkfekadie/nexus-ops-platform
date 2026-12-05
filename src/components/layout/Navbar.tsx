@@ -399,18 +399,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             </>
           )}
 
-          {/* Upwork Proposal & Architecture Spec Tab */}
-          <button
-            onClick={() => setCurrentTab('proposal-spec')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap ml-auto border transition-all ${
-              currentTab === 'proposal-spec'
-                ? 'bg-purple-600 text-white border-purple-500 shadow-sm'
-                : 'bg-purple-950/40 text-purple-300 border-purple-800/60 hover:bg-purple-900/60'
-            }`}
-          >
-            <ShieldCheck className="w-3.5 h-3.5 text-purple-400" />
-            Upwork Proposal & Architecture Blueprint
-          </button>
+          
         </div>
 
       </div>
